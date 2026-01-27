@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "Cadastrar Usuário",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

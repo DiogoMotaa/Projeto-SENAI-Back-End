@@ -1,0 +1,22 @@
+meta {
+  name: REGISTRAR COLETA 3
+  type: http
+  seq: 10
+}
+
+post {
+  url: http://127.0.0.1:5000/coletas
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+     "id_usuario": 3, "id_local": 3, "peso_lixo": 60.0, "tipo_lixo": "Plástico" 
+   }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,24 @@
+meta {
+  name: CADASTRAR USUUARIO 2
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://127.0.0.1:5000/usuarios
+  body: json
+  auth: inherit
+}
+
+body:json {
+   {
+      "nome": "Diogo",
+      "email": "diogo@email.com"
+    }
+    
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

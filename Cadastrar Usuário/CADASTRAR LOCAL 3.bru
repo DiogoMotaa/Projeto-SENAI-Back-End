@@ -1,0 +1,23 @@
+meta {
+  name: CADASTRAR LOCAL 3
+  type: http
+  seq: 9
+}
+
+post {
+  url: http://127.0.0.1:5000/locais
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "nome_praia": "Praia do Leme",
+    "dificuldade": 7
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
