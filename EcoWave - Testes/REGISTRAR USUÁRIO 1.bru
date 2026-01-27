@@ -1,19 +1,19 @@
 meta {
-  name: CADASTRAR LOCAL 3
+  name: REGISTRAR USUÁRIO 1
   type: http
-  seq: 9
+  seq: 1
 }
 
 post {
-  url: http://127.0.0.1:5000/locais
+  url: http://127.0.0.1:5000/usuarios
   body: json
   auth: inherit
 }
 
 body:json {
   {
-    "nome_praia": "Praia do Leme",
-    "dificuldade": 7
+    "nome": "Maria",
+    "email": "maria@email.com"
   }
 }
 
